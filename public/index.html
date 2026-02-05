@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="generator" content="Hugo 0.154.5"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vani Family - Vani Family</title>
+    <meta name="description" content="A family of entrepreneurs across Europe">
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-primary: #1a365d;
+            --color-secondary: #2c5282;
+            --color-accent: #d4af37;
+            --color-light: #f7fafc;
+            --color-text: #2d3748;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--color-text);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Crimson Pro', serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        
+        .slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-accent);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a365d',
+                        secondary: '#2c5282',
+                        accent: '#d4af37',
+                    },
+                    fontFamily: {
+                        serif: ['Crimson Pro', 'serif'],
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white shadow-sm sticky top-0 z-50 fade-in">
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                    <span class="text-white text-2xl font-bold font-serif">F</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold font-serif text-primary">Vani Family</h1>
+                    <p class="text-xs text-gray-600 tracking-wide">European Business Network</p>
+                </div>
+            </div>
+            
+            <ul class="hidden md:flex space-x-8">
+                
+                <li>
+                    <a href="/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Home
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="/businesses/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Our Businesses
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="/contact/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Contact
+                    </a>
+                </li>
+                
+            </ul>
+            
+            <button class="md:hidden text-primary">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+</header>
+
+    
+    <main>
+        
+
+
+<section class="relative bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+        <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+                <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                </pattern>
+            </defs>
+            <rect width="100" height="100" fill="url(#grid)" />
+        </svg>
+    </div>
+    
+    <div class="container mx-auto px-6 py-20 relative">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 slide-up">
+                <span class="gradient-text">One Family.</span><br>
+                <span class="text-primary">Many Ventures.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 slide-up delay-200 leading-relaxed">
+                From the Balkans to Central Europe, our family has built a diverse portfolio 
+                of businesses spanning media, technology, construction, and energy.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 slide-up delay-300">
+                <a href="#map" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-secondary transition-all hover:shadow-lg">
+                    Explore Our Network
+                </a>
+                <a href="/businesses/" class="bg-white text-primary px-8 py-3 rounded-lg font-semibold border-2 border-primary hover:bg-primary hover:text-white transition-all">
+                    View All Businesses
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="container mx-auto px-6 py-16">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="text-center slide-up delay-100">
+            <div class="text-4xl md:text-5xl font-serif font-bold text-primary mb-2">4</div>
+            <div class="text-gray-600 font-medium">Countries</div>
+        </div>
+        <div class="text-center slide-up delay-200">
+            <div class="text-4xl md:text-5xl font-serif font-bold text-primary mb-2">6+</div>
+            <div class="text-gray-600 font-medium">Businesses</div>
+        </div>
+        <div class="text-center slide-up delay-300">
+            <div class="text-4xl md:text-5xl font-serif font-bold text-primary mb-2">5</div>
+            <div class="text-gray-600 font-medium">Industries</div>
+        </div>
+        <div class="text-center slide-up delay-400">
+            <div class="text-4xl md:text-5xl font-serif font-bold text-primary mb-2">25+</div>
+            <div class="text-gray-600 font-medium">Years Combined</div>
+        </div>
+    </div>
+</section>
+
+
+<section id="map" class="container mx-auto px-6 py-20">
+    <div class="text-center mb-12 slide-up">
+        <h2 class="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">
+            Our European Network
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Click on each location to discover the businesses we operate in that region
+        </p>
+    </div>
+    
+    <div class="max-w-5xl mx-auto bg-white rounded-2xl shadow-xl p-8 md:p-12">
+        <div class="relative">
+            
+            <div id="europe-map" class="relative h-96 md:h-[500px] bg-gradient-to-br from-blue-50 to-gray-50 rounded-xl overflow-hidden">
+                
+                <svg viewBox="0 0 800 600" class="w-full h-full">
+                    
+                    <defs>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    
+                    
+                    <rect width="800" height="600" fill="#f0f4f8" opacity="0.5"/>
+                    
+                    <image href="https://upload.wikimedia.org/wikipedia/commons/f/fd/AETR_Signatories_%28Europe%29.svg" x="40" y="30" width="720" height="540" preserveAspectRatio="xMidYMid meet" opacity="0.95" />
+                    
+                    
+                    <g opacity="0.1">
+                        <line x1="0" y1="150" x2="800" y2="150" stroke="#1a365d" stroke-width="1"/>
+                        <line x1="0" y1="300" x2="800" y2="300" stroke="#1a365d" stroke-width="1"/>
+                        <line x1="0" y1="450" x2="800" y2="450" stroke="#1a365d" stroke-width="1"/>
+                        <line x1="200" y1="0" x2="200" y2="600" stroke="#1a365d" stroke-width="1"/>
+                        <line x1="400" y1="0" x2="400" y2="600" stroke="#1a365d" stroke-width="1"/>
+                        <line x1="600" y1="0" x2="600" y2="600" stroke="#1a365d" stroke-width="1"/>
+                    </g>
+                    
+                    
+                    <g id="connection-lines" opacity="0.2">
+                        <line x1="320" y1="420" x2="380" y2="320" stroke="#d4af37" stroke-width="2" stroke-dasharray="5,5"/>
+                        <line x1="320" y1="420" x2="240" y2="280" stroke="#d4af37" stroke-width="2" stroke-dasharray="5,5"/>
+                        <line x1="320" y1="420" x2="480" y2="240" stroke="#d4af37" stroke-width="2" stroke-dasharray="5,5"/>
+                        <line x1="380" y1="320" x2="240" y2="280" stroke="#d4af37" stroke-width="2" stroke-dasharray="5,5"/>
+                    </g>
+                    
+                    
+                    
+                    <g class="location-marker cursor-default" data-location="albania" transform="translate(320, 420)">
+                        <circle r="20" fill="#1a365d" class="pulse-ring" opacity="0.3"/>
+                        <circle r="12" class="dot hover:r-14 transition-all" fill="#d4af37" filter="url(#glow)" />
+                        <circle r="8" fill="white" opacity="0.8"/>
+                        <text y="35" text-anchor="middle" fill="#1a365d" font-size="14" font-weight="600">Tirana</text>
+                        <text y="50" text-anchor="middle" fill="#2c5282" font-size="11">2 Businesses</text>
+                    </g>
+                    
+                    
+                    <g class="location-marker cursor-default" data-location="greece" transform="translate(380, 320)">
+                        <circle r="20" fill="#1a365d" class="pulse-ring" opacity="0.3"/>
+                        <circle r="12" class="dot hover:r-14 transition-all" fill="#d4af37" filter="url(#glow)" />
+                        <circle r="8" fill="white" opacity="0.8"/>
+                        <text y="35" text-anchor="middle" fill="#1a365d" font-size="14" font-weight="600">Athens</text>
+                        <text y="50" text-anchor="middle" fill="#2c5282" font-size="11">1 Business</text>
+                    </g>
+                    
+                    
+                    <g class="location-marker cursor-default" data-location="london" transform="translate(240, 280)">
+                        <circle r="20" fill="#1a365d" class="pulse-ring" opacity="0.3"/>
+                        <circle r="12" class="dot hover:r-14 transition-all" fill="#d4af37" filter="url(#glow)" />
+                        <circle r="8" fill="white" opacity="0.8"/>
+                        <text y="35" text-anchor="middle" fill="#1a365d" font-size="14" font-weight="600">London</text>
+                        <text y="50" text-anchor="middle" fill="#2c5282" font-size="11">2 Businesses</text>
+                    </g>
+                    
+                    
+                    <g class="location-marker cursor-default" data-location="germany" transform="translate(480, 240)">
+                        <circle r="20" fill="#1a365d" class="pulse-ring" opacity="0.3"/>
+                        <circle r="12" class="dot hover:r-14 transition-all" fill="#d4af37" filter="url(#glow)" />
+                        <circle r="8" fill="white" opacity="0.8"/>
+                        <text y="35" text-anchor="middle" fill="#1a365d" font-size="14" font-weight="600">Berlin</text>
+                        <text y="50" text-anchor="middle" fill="#2c5282" font-size="11">1 Business</text>
+                    </g>
+                </svg>
+            </div>
+            
+            
+            <div id="business-cards" class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="business-card hidden" data-location="albania">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇦🇱 Albania
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">TV Broadcast</h3>
+                            </div>
+                            <div class="text-4xl">📺</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Leading television broadcast network delivering quality content across Albania.</p>
+                        <a href="/businesses/tv-broadcast-albania/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="business-card hidden" data-location="albania">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇦🇱 Albania
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">Travel Agency</h3>
+                            </div>
+                            <div class="text-4xl">✈️</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Premium travel experiences showcasing the beauty of Albania and beyond.</p>
+                        <a href="/businesses/travel-agency-albania/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                
+                
+                <div class="business-card hidden" data-location="greece">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇬🇷 Greece
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">Construction & Renovation</h3>
+                            </div>
+                            <div class="text-4xl">🏗️</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Expert construction and renovation services building Greece's future.</p>
+                        <a href="/businesses/construction-greece/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                
+                
+                <div class="business-card hidden" data-location="london">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇬🇧 London
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">Construction & Renovation</h3>
+                            </div>
+                            <div class="text-4xl">🏗️</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Premium construction services transforming London properties.</p>
+                        <a href="/businesses/construction-london/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="business-card hidden" data-location="london">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇬🇧 London
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">Heating Solutions</h3>
+                            </div>
+                            <div class="text-4xl">🔥</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Industrial and residential heating systems for comfort and efficiency.</p>
+                        <a href="/businesses/heating-london/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                
+                
+                <div class="business-card hidden" data-location="germany">
+                    <div class="bg-gradient-to-br from-primary to-secondary text-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start justify-between mb-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold mb-2">
+                                    🇩🇪 Germany
+                                </span>
+                                <h3 class="text-2xl font-serif font-bold">Software Development</h3>
+                            </div>
+                            <div class="text-4xl">💻</div>
+                        </div>
+                        <p class="text-gray-100 mb-4">Innovative software solutions powering digital transformation.</p>
+                        <a href="/businesses/software-germany/" class="inline-block text-accent hover:underline font-semibold">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="bg-white py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16 slide-up">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">
+                Diverse Industries, Unified Vision
+            </h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Our family's entrepreneurial spirit spans multiple sectors, each contributing to our collective success
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">📺</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Media & Broadcasting</h3>
+                <p class="text-gray-600 leading-relaxed">Television broadcasting bringing quality entertainment and news to audiences.</p>
+            </div>
+            
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">✈️</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Travel & Tourism</h3>
+                <p class="text-gray-600 leading-relaxed">Creating unforgettable travel experiences and exploring new destinations.</p>
+            </div>
+            
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">💻</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Technology & Software</h3>
+                <p class="text-gray-600 leading-relaxed">Developing innovative software solutions for the digital age.</p>
+            </div>
+            
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">🏗️</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Construction & Renovation</h3>
+                <p class="text-gray-600 leading-relaxed">Building and transforming spaces with quality craftsmanship.</p>
+            </div>
+            
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">🔥</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Heating & Energy</h3>
+                <p class="text-gray-600 leading-relaxed">Providing efficient heating solutions for homes and industries.</p>
+            </div>
+            
+            <div class="card-hover bg-gray-50 p-8 rounded-xl border-2 border-gray-100">
+                <div class="text-5xl mb-4">🤝</div>
+                <h3 class="text-2xl font-serif font-bold text-primary mb-3">Family Values</h3>
+                <p class="text-gray-600 leading-relaxed">Built on trust, integrity, and a commitment to excellence across generations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="container mx-auto px-6 py-20">
+    <div class="bg-gradient-to-br from-primary to-secondary rounded-2xl shadow-2xl overflow-hidden">
+        <div class="p-12 md:p-16 text-center text-white">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">
+                Ready to Work With Us?
+            </h2>
+            <p class="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
+                Whether you need construction services, software development, or media production, 
+                our family businesses are ready to deliver excellence.
+            </p>
+            <a href="/contact/" class="inline-block bg-accent text-primary px-10 py-4 rounded-lg font-bold text-lg hover:bg-yellow-400 transition-all hover:shadow-xl">
+                Get In Touch
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    @keyframes pulse-ring {
+        0%, 100% {
+            opacity: 0.3;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.1;
+            transform: scale(1.2);
+        }
+    }
+    
+    .pulse-ring {
+         
+        animation: none;
+        opacity: 0.12;
+    }
+    
+    .location-marker {
+        transition: none;
+    }
+    
+    .location-marker:hover {
+         
+    }
+
+     
+    .location-marker .dot {
+        transition: fill 0.18s ease, transform 0.18s ease;
+        fill: var(--color-accent);
+    }
+
+    .location-marker:hover .dot {
+        fill: var(--color-primary);
+        transform: scale(1.12);
+    }
+</style>
+
+
+    </main>
+    
+    <footer class="bg-primary text-white mt-20">
+    <div class="container mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-2xl font-serif font-bold mb-4">Vani Family</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    A family of entrepreneurs building businesses across Europe, 
+                    united by shared values and a commitment to excellence.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Our Locations</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li>🇦🇱 Tirana, Albania</li>
+                    <li>🇬🇷 Athens, Greece</li>
+                    <li>🇬🇧 London, United Kingdom</li>
+                    <li>🇩🇪 Berlin, Germany</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Quick Links</h4>
+                <ul class="space-y-2">
+                    
+                    <li>
+                        <a href="/" class="text-gray-300 hover:text-accent transition-colors">
+                            Home
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/businesses/" class="text-gray-300 hover:text-accent transition-colors">
+                            Our Businesses
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/contact/" class="text-gray-300 hover:text-accent transition-colors">
+                            Contact
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+            <p>&copy; 2026 Vani Family. Building businesses, strengthening family bonds.</p>
+        </div>
+    </div>
+</footer>
+
+    
+    <script src="/js/main.js"></script>
+</body>
+</html>

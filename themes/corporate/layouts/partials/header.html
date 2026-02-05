@@ -1,0 +1,31 @@
+<header class="bg-white shadow-sm sticky top-0 z-50 fade-in">
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                    <span class="text-white text-2xl font-bold font-serif">F</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold font-serif text-primary">{{ .Site.Title }}</h1>
+                    <p class="text-xs text-gray-600 tracking-wide">European Business Network</p>
+                </div>
+            </div>
+            
+            <ul class="hidden md:flex space-x-8">
+                {{ range .Site.Menus.main }}
+                <li>
+                    <a href="{{ .URL }}" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        {{ .Name }}
+                    </a>
+                </li>
+                {{ end }}
+            </ul>
+            
+            <button class="md:hidden text-primary">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+</header>

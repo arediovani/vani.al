@@ -1,0 +1,40 @@
+<footer class="bg-primary text-white mt-20">
+    <div class="container mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-2xl font-serif font-bold mb-4">{{ .Site.Title }}</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    A family of entrepreneurs building businesses across Europe, 
+                    united by shared values and a commitment to excellence.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Our Locations</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li>🇦🇱 Tirana, Albania</li>
+                    <li>🇬🇷 Athens, Greece</li>
+                    <li>🇬🇧 London, United Kingdom</li>
+                    <li>🇩🇪 Berlin, Germany</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Quick Links</h4>
+                <ul class="space-y-2">
+                    {{ range .Site.Menus.main }}
+                    <li>
+                        <a href="{{ .URL }}" class="text-gray-300 hover:text-accent transition-colors">
+                            {{ .Name }}
+                        </a>
+                    </li>
+                    {{ end }}
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+            <p>&copy; {{ now.Year }} {{ .Site.Title }}. Building businesses, strengthening family bonds.</p>
+        </div>
+    </div>
+</footer>

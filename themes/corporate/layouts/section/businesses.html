@@ -1,0 +1,113 @@
+{{ define "main" }}
+
+<section class="bg-gradient-to-br from-gray-50 to-gray-100 py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16 slide-up">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold mb-6">
+                <span class="gradient-text">Our Businesses</span>
+            </h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Explore the diverse portfolio of family-owned businesses operating across four European countries
+            </p>
+        </div>
+        
+        <!-- Filter by Country -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12 slide-up delay-200">
+            <button class="filter-btn active px-6 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-secondary transition-all" data-filter="all">
+                All Businesses
+            </button>
+            <button class="filter-btn px-6 py-3 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-all" data-filter="albania">
+                🇦🇱 Albania
+            </button>
+            <button class="filter-btn px-6 py-3 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-all" data-filter="greece">
+                🇬🇷 Greece
+            </button>
+            <button class="filter-btn px-6 py-3 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-all" data-filter="london">
+                🇬🇧 London
+            </button>
+            <button class="filter-btn px-6 py-3 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-all" data-filter="germany">
+                🇩🇪 Germany
+            </button>
+        </div>
+        
+        <!-- Business Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            {{ range where .Site.RegularPages "Section" "businesses" }}
+            <div class="business-item card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-location="{{ lower (replace .Params.location ", " "-") }}">
+                <div class="bg-gradient-to-br from-primary to-secondary p-6 text-white">
+                    <div class="flex items-start justify-between mb-4">
+                        <span class="inline-block px-3 py-1 bg-white bg-opacity-20 rounded-full text-xs font-semibold">
+                            {{ .Params.location_flag }} {{ .Params.location }}
+                        </span>
+                        <span class="text-3xl">
+                            {{ if eq .Params.industry "Media & Broadcasting" }}📺
+                            {{ else if eq .Params.industry "Travel & Tourism" }}✈️
+                            {{ else if eq .Params.industry "Technology & Software" }}💻
+                            {{ else if eq .Params.industry "Construction & Real Estate" }}🏗️
+                            {{ else if eq .Params.industry "Energy & Heating" }}🔥
+                            {{ else }}🏢{{ end }}
+                        </span>
+                    </div>
+                    <h2 class="text-2xl font-serif font-bold mb-2">{{ .Title }}</h2>
+                    <p class="text-sm text-gray-200">{{ .Params.industry }}</p>
+                </div>
+                
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        {{ .Params.tagline }}
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        {{ range first 3 .Params.tags }}
+                        <span class="text-xs px-3 py-1 bg-gray-100 text-gray-700 rounded-full">{{ . }}</span>
+                        {{ end }}
+                    </div>
+                    
+                    <a href="{{ .Permalink }}" class="inline-flex items-center text-primary font-semibold hover:text-secondary transition-colors">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const businessItems = document.querySelectorAll('.business-item');
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const filter = this.getAttribute('data-filter');
+            
+            // Update active button
+            filterBtns.forEach(b => b.classList.remove('active', 'bg-primary', 'text-white'));
+            filterBtns.forEach(b => b.classList.add('bg-white', 'text-primary'));
+            this.classList.add('active', 'bg-primary', 'text-white');
+            this.classList.remove('bg-white', 'text-primary');
+            
+            // Filter businesses
+            businessItems.forEach(item => {
+                const location = item.getAttribute('data-location');
+                
+                if (filter === 'all') {
+                    item.style.display = 'block';
+                    item.style.animation = 'slideUp 0.5s ease-out forwards';
+                } else if (location.includes(filter.toLowerCase())) {
+                    item.style.display = 'block';
+                    item.style.animation = 'slideUp 0.5s ease-out forwards';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+});
+</script>
+
+{{ end }}

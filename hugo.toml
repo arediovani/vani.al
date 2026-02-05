@@ -1,0 +1,22 @@
+baseURL = 'https://vani.al/'
+languageCode = 'en-us'
+title = 'Vani Family'
+theme = 'corporate'
+
+[params]
+  description = 'A family of entrepreneurs across Europe'
+  author = 'Aredio Vani'
+
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 1
+  [[menu.main]]
+    name = 'Our Businesses'
+    url = '/businesses/'
+    weight = 2
+  [[menu.main]]
+    name = 'Contact'
+    url = '/contact/'
+    weight = 3

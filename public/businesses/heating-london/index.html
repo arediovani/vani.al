@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heating Solutions London - Vani Family</title>
+    <meta name="description" content="A family of entrepreneurs across Europe">
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-primary: #1a365d;
+            --color-secondary: #2c5282;
+            --color-accent: #d4af37;
+            --color-light: #f7fafc;
+            --color-text: #2d3748;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--color-text);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Crimson Pro', serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        
+        .slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-accent);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a365d',
+                        secondary: '#2c5282',
+                        accent: '#d4af37',
+                    },
+                    fontFamily: {
+                        serif: ['Crimson Pro', 'serif'],
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white shadow-sm sticky top-0 z-50 fade-in">
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                    <span class="text-white text-2xl font-bold font-serif">F</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold font-serif text-primary">Vani Family</h1>
+                    <p class="text-xs text-gray-600 tracking-wide">European Business Network</p>
+                </div>
+            </div>
+            
+            <ul class="hidden md:flex space-x-8">
+                
+                <li>
+                    <a href="/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Home
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="/businesses/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Our Businesses
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="/contact/" class="nav-link text-gray-700 hover:text-primary font-medium">
+                        Contact
+                    </a>
+                </li>
+                
+            </ul>
+            
+            <button class="md:hidden text-primary">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+</header>
+
+    
+    <main>
+        
+
+<article class="bg-white">
+    
+    <section class="relative bg-gradient-to-br from-primary to-secondary text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 py-20 relative">
+            <div class="max-w-4xl">
+                <div class="inline-block px-4 py-2 bg-white bg-opacity-20 rounded-full text-sm font-semibold mb-6 slide-up">
+                    🇬🇧 London, United Kingdom
+                </div>
+                <h1 class="text-5xl md:text-6xl font-serif font-bold mb-6 slide-up delay-100">
+                    Heating Solutions London
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-100 mb-8 slide-up delay-200 leading-relaxed">
+                    Professional heating systems for homes and industries across London
+                </p>
+                <div class="flex flex-wrap gap-3 slide-up delay-300">
+                    <span class="px-4 py-2 bg-accent text-primary rounded-lg font-semibold">Energy &amp; Heating</span>
+                    
+                    <span class="px-4 py-2 bg-white bg-opacity-20 rounded-lg">Heating</span>
+                    
+                    <span class="px-4 py-2 bg-white bg-opacity-20 rounded-lg">HVAC</span>
+                    
+                    <span class="px-4 py-2 bg-white bg-opacity-20 rounded-lg">Boilers</span>
+                    
+                    <span class="px-4 py-2 bg-white bg-opacity-20 rounded-lg">Energy Efficiency</span>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    <section class="container mx-auto px-6 py-16">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="prose prose-lg max-w-none mb-16">
+                <h2 id="keeping-london-warm">Keeping London Warm</h2>
+<p>Specializing in residential and industrial heating systems, we provide comprehensive heating services throughout London. From new boiler installations to emergency repairs, our Gas Safe registered engineers deliver reliable, efficient heating solutions that keep homes and businesses comfortable year-round.</p>
+<h2 id="residential-heating-excellence">Residential Heating Excellence</h2>
+<p>Your home&rsquo;s heating system is essential for comfort and wellbeing. We install, maintain, and repair all types of residential heating systems, ensuring your family stays warm throughout the coldest months. Our expertise covers combi boilers, system boilers, conventional boilers, and underfloor heating.</p>
+<h2 id="industrial--commercial-heating">Industrial &amp; Commercial Heating</h2>
+<p>Large-scale heating requires specialized knowledge and equipment. We design and install heating systems for warehouses, factories, office buildings, and commercial premises. Our industrial solutions are reliable, efficient, and compliant with all relevant regulations.</p>
+<h2 id="energy-efficient-solutions">Energy-Efficient Solutions</h2>
+<p>Modern heating systems can significantly reduce energy consumption and costs. We recommend and install high-efficiency boilers, smart controls, and optimized heating configurations that lower bills while maintaining comfort. Our expertise in energy-efficient systems helps clients save money and reduce environmental impact.</p>
+<h2 id="boiler-replacement--upgrades">Boiler Replacement &amp; Upgrades</h2>
+<p>If your boiler is old, inefficient, or unreliable, we provide straightforward replacement services. We help you choose the right boiler for your property size, hot water needs, and budget, then install it with minimal disruption. All installations come with manufacturer warranties and our workmanship guarantee.</p>
+<h2 id="preventive-maintenance">Preventive Maintenance</h2>
+<p>Annual boiler servicing is essential for safety, efficiency, and longevity. Our comprehensive service checks all components, cleans critical parts, tests safety features, and identifies potential issues before they become expensive problems. Regular servicing also maintains manufacturer warranties.</p>
+<h2 id="emergency-repairs">Emergency Repairs</h2>
+<p>Heating breakdowns are stressful, especially during winter. Our emergency repair service provides rapid response when you need it most. Our vans carry common parts and tools, enabling many repairs to be completed on the first visit.</p>
+<h2 id="smart-heating-technology">Smart Heating Technology</h2>
+<p>We install and configure smart heating controls that give you precision control over your home&rsquo;s temperature. From smartphone apps to programmable thermostats and zone controls, modern technology makes heating more convenient and efficient than ever.</p>
+<h2 id="qualified--insured">Qualified &amp; Insured</h2>
+<p>All our engineers are Gas Safe registered, fully insured, and continuously trained on the latest heating technologies. We comply with all building regulations and manufacturer specifications, ensuring safe, professional installations every time.</p>
+
+            </div>
+            
+            
+            
+            <div class="mb-16">
+                <h2 class="text-3xl font-serif font-bold text-primary mb-8">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Boiler Installation</h3>
+                        <p class="text-gray-600">New boiler installation with energy-efficient systems from leading manufacturers.</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Central Heating Systems</h3>
+                        <p class="text-gray-600">Complete central heating design, installation, and upgrades for optimal comfort.</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Industrial Heating</h3>
+                        <p class="text-gray-600">Large-scale heating solutions for warehouses, factories, and commercial premises.</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Boiler Servicing &amp; Repairs</h3>
+                        <p class="text-gray-600">Annual servicing and emergency repairs to keep your heating running reliably.</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Radiator Installation</h3>
+                        <p class="text-gray-600">Modern radiator installation including designer and traditional options.</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-100 hover:border-accent transition-all">
+                        <h3 class="text-xl font-bold text-primary mb-3">Smart Heating Controls</h3>
+                        <p class="text-gray-600">Smart thermostats and zoning systems for efficient, convenient temperature control.</p>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+            
+            <div class="mb-16">
+                <h2 class="text-3xl font-serif font-bold text-primary mb-8">Why Choose Us</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <div class="text-center p-6">
+                        <div class="text-5xl mb-4">🔥</div>
+                        <h3 class="text-lg font-bold text-primary mb-2">Gas Safe Registered</h3>
+                        <p class="text-gray-600 text-sm">Fully qualified engineers certified for safe gas work and boiler installation</p>
+                    </div>
+                    
+                    <div class="text-center p-6">
+                        <div class="text-5xl mb-4">💰</div>
+                        <h3 class="text-lg font-bold text-primary mb-2">Energy Savings</h3>
+                        <p class="text-gray-600 text-sm">Modern, efficient systems reducing energy bills and environmental impact</p>
+                    </div>
+                    
+                    <div class="text-center p-6">
+                        <div class="text-5xl mb-4">🚨</div>
+                        <h3 class="text-lg font-bold text-primary mb-2">24/7 Emergency Service</h3>
+                        <p class="text-gray-600 text-sm">Round-the-clock emergency callout for urgent heating breakdowns</p>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+            <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-8 md:p-12 text-center">
+                <h2 class="text-3xl font-serif font-bold text-primary mb-4">
+                    Interested in Working Together?
+                </h2>
+                <p class="text-lg text-gray-600 mb-6 max-w-2xl mx-auto">
+                    Get in touch with us to discuss how we can help with your Energy &amp; Heating needs.
+                </p>
+                
+                <a href="mailto:info@heatingsolutions-london.co.uk" class="inline-block bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-secondary transition-all hover:shadow-lg mr-4">
+                    Send Email
+                </a>
+                
+                
+                <a href="tel:&#43;44%2020%202345%206789" class="inline-block bg-accent text-primary px-8 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-all">
+                    Call Us
+                </a>
+                
+            </div>
+        </div>
+    </section>
+    
+    
+    <section class="container mx-auto px-6 pb-16">
+        <div class="text-center">
+            <a href="/" class="inline-flex items-center text-primary hover:text-secondary font-semibold">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+                Back to Home
+            </a>
+        </div>
+    </section>
+</article>
+
+<style>
+    .prose {
+        color: #2d3748;
+    }
+    
+    .prose h2 {
+        font-family: 'Crimson Pro', serif;
+        color: #1a365d;
+        font-weight: 700;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .prose p {
+        line-height: 1.8;
+        margin-bottom: 1rem;
+    }
+    
+    .prose strong {
+        color: #1a365d;
+        font-weight: 600;
+    }
+</style>
+
+
+    </main>
+    
+    <footer class="bg-primary text-white mt-20">
+    <div class="container mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-2xl font-serif font-bold mb-4">Vani Family</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    A family of entrepreneurs building businesses across Europe, 
+                    united by shared values and a commitment to excellence.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Our Locations</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li>🇦🇱 Tirana, Albania</li>
+                    <li>🇬🇷 Athens, Greece</li>
+                    <li>🇬🇧 London, United Kingdom</li>
+                    <li>🇩🇪 Berlin, Germany</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-semibold mb-4 text-accent">Quick Links</h4>
+                <ul class="space-y-2">
+                    
+                    <li>
+                        <a href="/" class="text-gray-300 hover:text-accent transition-colors">
+                            Home
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/businesses/" class="text-gray-300 hover:text-accent transition-colors">
+                            Our Businesses
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/contact/" class="text-gray-300 hover:text-accent transition-colors">
+                            Contact
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+            <p>&copy; 2026 Vani Family. Building businesses, strengthening family bonds.</p>
+        </div>
+    </div>
+</footer>
+
+    
+    <script src="/js/main.js"></script>
+</body>
+</html>

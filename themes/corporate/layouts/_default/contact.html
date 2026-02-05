@@ -1,0 +1,123 @@
+{{ define "main" }}
+
+<section class="bg-gradient-to-br from-gray-50 to-gray-100 py-20">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 slide-up">
+                <h1 class="text-5xl md:text-6xl font-serif font-bold mb-6">
+                    <span class="gradient-text">Get In Touch</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Whether you're interested in our services or exploring partnership opportunities, we'd love to hear from you
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 slide-up delay-100">
+                    <h2 class="text-3xl font-serif font-bold text-primary mb-6">Send us a Message</h2>
+                    
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Your Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors" required>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors" required>
+                        </div>
+                        
+                        <div>
+                            <label for="business" class="block text-sm font-semibold text-gray-700 mb-2">Which business interests you?</label>
+                            <select id="business" name="business" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors">
+                                <option value="">Select a business...</option>
+                                <option value="tv-broadcast">TV Broadcast (Albania)</option>
+                                <option value="travel">Travel Agency (Albania)</option>
+                                <option value="software">Software Development (Germany)</option>
+                                <option value="construction-greece">Construction & Renovation (Greece)</option>
+                                <option value="construction-london">Construction & Renovation (London)</option>
+                                <option value="heating">Heating Solutions (London)</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">Your Message</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-white py-4 rounded-lg font-semibold text-lg hover:bg-secondary transition-all hover:shadow-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="slide-up delay-200">
+                    <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                        <h2 class="text-3xl font-serif font-bold text-primary mb-6">Our Locations</h2>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="font-bold text-lg text-primary mb-2">🇦🇱 Albania</h3>
+                                <p class="text-gray-600">Tirana, Albania</p>
+                                <p class="text-sm text-gray-500">TV Broadcast & Travel Agency</p>
+                            </div>
+                            
+                            <div class="border-t pt-6">
+                                <h3 class="font-bold text-lg text-primary mb-2">🇬🇷 Greece</h3>
+                                <p class="text-gray-600">Athens, Greece</p>
+                                <p class="text-sm text-gray-500">Construction & Renovation</p>
+                            </div>
+                            
+                            <div class="border-t pt-6">
+                                <h3 class="font-bold text-lg text-primary mb-2">🇬🇧 United Kingdom</h3>
+                                <p class="text-gray-600">London, UK</p>
+                                <p class="text-sm text-gray-500">Construction & Heating Solutions</p>
+                            </div>
+                            
+                            <div class="border-t pt-6">
+                                <h3 class="font-bold text-lg text-primary mb-2">🇩🇪 Germany</h3>
+                                <p class="text-gray-600">Berlin, Germany</p>
+                                <p class="text-sm text-gray-500">Software Development</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-primary to-secondary rounded-2xl shadow-xl p-8 text-white">
+                        <h3 class="text-2xl font-serif font-bold mb-4">Why Work With Us?</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 text-accent flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>Family values driving business excellence</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 text-accent flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>Decades of combined industry experience</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 text-accent flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>Pan-European presence and network</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 text-accent flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>Commitment to quality and innovation</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{ end }}
